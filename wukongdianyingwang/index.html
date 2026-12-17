@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悟空电影网免费观看_高清影视在线观看_电影电视剧资源推荐</title>
+<meta name="description" content="悟空电影网免费观看提供高清电影、电视剧、动漫与综艺的在线观看入口与片单推荐，涵盖新片速递、经典回顾、追剧指南与观影排行，帮助影迷快速找到想看的影片。">
+<meta name="keywords" content="悟空电影网免费观看,高清影视在线观看,电影电视剧资源,免费电影观看,影视片单推荐">
+<meta name="theme-color" content="#1d3b8b">
+<meta property="og:title" content="悟空电影网免费观看_高清影视在线观看_电影电视剧资源推荐">
+<meta property="og:description" content="悟空电影网免费观看，聚合高清电影、热播剧集与动漫综艺，附片单解析与观影指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d3b8b;
+  --brand-2:#2f6bd8;
+  --brand-3:#f2b23c;
+  --ink:#16203a;
+  --ink-2:#3c4767;
+  --muted:#6b7594;
+  --line:#dfe5f1;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,59,139,.10);
+  --shadow-lg:0 18px 48px rgba(29,59,139,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,3.4vw,2.4rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.2rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:rgba(47,107,216,.22)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--brand);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(29,59,139,.28);
+}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  color:var(--brand);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.nav a{
+  color:var(--ink-2);font-size:.94rem;padding:.45rem .7rem;border-radius:9px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf0fd;color:var(--brand);text-decoration:none}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.5rem}
+.search-box input{
+  width:12rem;font-size:.9rem;padding:.5rem .7rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,107,216,.15)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font-family:inherit;font-size:.94rem;font-weight:600;
+  padding:.6rem 1.15rem;border-radius:10px;transition:transform .18s,box-shadow .18s,background .18s;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;text-decoration:none;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(29,59,139,.28);text-decoration:none}
+.btn:active{transform:translateY(0)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-sm{padding:.4rem .8rem;font-size:.85rem;border-radius:9px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#13235a 0%,#1d3b8b 48%,#2f6bd8 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(242,178,60,.35),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{color:rgba(255,255,255,.9);font-size:clamp(.98rem,1.5vw,1.1rem);max-width:38rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.9rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-3)}
+.hero-stats div span{font-size:.86rem;color:rgba(255,255,255,.82)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.86rem;color:rgba(255,255,255,.85);margin-top:.6rem}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+.filter-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(29,59,139,.22)}
+
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.movie-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.movie-card:hover,.movie-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d8f8}
+.movie-card .thumb{position:relative;overflow:hidden;background:#e8eefb}
+.movie-card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.movie-card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(19,35,90,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:8px;letter-spacing:.04em;
+}
+.score{
+  position:absolute;bottom:.7rem;right:.7rem;background:var(--brand-3);color:#3a2700;
+  font-weight:800;font-size:.82rem;padding:.15rem .55rem;border-radius:8px;
+}
+.movie-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.movie-body h3{margin:0;font-size:1.03rem}
+.movie-meta{font-size:.82rem;color:var(--muted);margin:0}
+.movie-body p{font-size:.9rem;margin:0;color:var(--ink-2)}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.75rem;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  background:#f2f6ff;border:1px solid var(--line);color:var(--brand);cursor:pointer;
+  border-radius:9px;padding:.35rem .7rem;font-size:.82rem;font-family:inherit;font-weight:600;
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{background:#e3ecfd}
+.like-btn.on{background:#ffe9c9;border-color:var(--brand-3);color:#8a5a00}
+.fav-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{color:var(--muted);font-size:.95rem;padding:1rem 0;display:none}
+
+/* pills / detail intro */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.media-frame{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.media-frame img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.tag-row{display:flex;gap:.45rem;flex-wrap:wrap;margin:1rem 0}
+.tag{background:#eaf1ff;color:var(--brand);font-size:.8rem;padding:.25rem .7rem;border-radius:8px}
+
+/* list */
+.rank-list{list-style:none;padding:0;margin:0;counter-reset:rank}
+.rank-list li{
+  counter-increment:rank;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;margin-bottom:.8rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.rank-list li:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.rank-list li::before{
+  content:counter(rank,decimal-leading-zero);
+  font-weight:800;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;font-size:.85rem;
+}
+.rank-list h3{margin:0;font-size:1rem}
+.rank-list p{margin:.15rem 0 0;font-size:.88rem;color:var(--muted)}
+.rank-up{color:var(--ok);font-size:.82rem;font-weight:700;white-space:nowrap}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  font-size:1rem;font-weight:600;color:var(--ink);padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f5f8ff}
+.faq-q .caret{color:var(--brand-2);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .caret{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{font-size:.94rem;margin:0}
+
+/* tips */
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.tip{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .2s,box-shadow .2s}
+.tip:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tip h3{font-size:1.02rem;margin-bottom:.4rem}
+.tip p{font-size:.9rem;margin:0}
+.tip-num{
+  width:2rem;height:2rem;border-radius:9px;background:#eaf1ff;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+
+/* about brand */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about p{font-size:.96rem}
+
+/* footer */
+.site-footer{background:#10203f;color:#c8d3ee;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c8d3ee;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#93a3c6;
+}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:rgba(19,35,90,.95);color:#fff;padding:.7rem 1.15rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:100;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;cursor:pointer;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+  .about{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .nav.open{max-height:26rem;padding-bottom:.6rem}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .search-box{width:100%;margin:.4rem 0 0}
+  .search-box input{width:100%}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .tips{grid-template-columns:1fr}
+  .rank-list li{grid-template-columns:auto 1fr;row-gap:.3rem}
+  .rank-up{grid-column:2}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{padding:.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="悟空电影网免费观看 首页">
+      <span class="logo-mark" aria-hidden="true">悟</span>
+      <span>悟空电影网免费观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#featured">精选片单</a>
+      <a href="#charts">观影排行</a>
+      <a href="#guide">观看指南</a>
+      <a href="#review">影迷说</a>
+      <a href="#faq">常见问题</a>
+      <div class="search-box">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索影片</label>
+        <input type="search" id="searchInput" placeholder="搜索片名 / 类型 / 年份" autocomplete="off">
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">WUKONG CINEMA · 2026</span>
+        <h1>悟空电影网免费观看，把想看的电影一次找齐</h1>
+        <p class="lead">从院线新片速递到高分经典回顾，从热播剧集到治愈系动漫，悟空电影网免费观看为影迷整理清晰的在线观看入口与片单解读，用更省时间的路径，找到今晚值得打开的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#featured">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>收录影片条目</span></div>
+          <div><strong>46</strong><span>细分类型标签</span></div>
+          <div><strong>每日</strong><span>更新片单与排行</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影厅内观众仰望大银幕，悟空电影网免费观看推荐的热门影片正在放映" loading="eager" width="900" height="562">
+        <figcaption>本周主推：冬日高燃剧场与治愈系剧情双线并行，适合不同心情的夜晚。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section id="featured" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>精选片单：悟空电影网免费观看本周力推</h2>
+        <p>按题材标签筛选，看看哪些电影电视剧资源正被大量影迷关注。所有条目均提供简介、评分与类型说明，方便你快速判断是否合口味。</p>
+      </div>
+
+      <div class="filter-row" id="filterRow" role="group" aria-label="按类型筛选影片">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="科幻" type="button">科幻</button>
+        <button class="chip" data-filter="剧情" type="button">剧情</button>
+        <button class="chip" data-filter="动作" type="button">动作</button>
+        <button class="chip" data-filter="爱情" type="button">爱情</button>
+        <button class="chip" data-filter="动画" type="button">动画</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+      </div>
+
+      <div class="grid grid-3" id="movieGrid">
+
+        <article class="movie-card" data-genre="科幻" data-title="星际回声 2026 硬核科幻电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="深空与星云画面，代表悟空电影网免费观看的科幻电影星际回声" loading="lazy" width="800" height="500">
+            <span class="badge">新片速递</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="movie-body">
+            <h3>星际回声</h3>
+            <p class="movie-meta">科幻 · 2026 · 2小时18分 · 高清影视在线观看</p>
+            <p>远航舰队在天鹅座边缘接收到一段重复信号，工程师必须在燃料耗尽前判断那是求救还是陷阱。节奏稳健，视效克制。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">♡ 喜欢 <span class="like-num">128</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="剧情" data-title="长街晚照 温暖剧情片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="傍晚城市长街与灯光，对应悟空电影网免费观看的剧情片长街晚照" loading="lazy" width="800" height="500">
+            <span class="badge">口碑之作</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="movie-body">
+            <h3>长街晚照</h3>
+            <p class="movie-meta">剧情 · 2025 · 1小时52分 · 电影电视剧资源</p>
+            <p>一家开了三十年的老照相馆即将关门，三代人的旧照片在清点中重新串起。平实叙事里藏着很强的情绪后劲。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">♡ 喜欢 <span class="like-num">216</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="动作" data-title="疾风边界 警匪动作片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="动作片中飞驰的车辆与城市夜色，悟空电影网免费观看推荐疾风边界" loading="lazy" width="800" height="500">
+            <span class="badge">高燃</span>
+            <span class="score">8.4</span>
+          </div>
+          <div class="movie-body">
+            <h3>疾风边界</h3>
+            <p class="movie-meta">动作 · 2025 · 2小时05分 · 免费电影观看</p>
+            <p>跨境追捕与雨夜飞车交织，动作场面走写实路线。剧本把更多笔墨给了两位执法者的抉择与代价。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">♡ 喜欢 <span class="like-num">173</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="爱情" data-title="海雾来信 爱情电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="海边晨雾与浪花，代表悟空电影网免费观看的爱情片海雾来信" loading="lazy" width="800" height="500">
+            <span class="badge">治愈</span>
+            <span class="score">8.6</span>
+          </div>
+          <div class="movie-body">
+            <h3>海雾来信</h3>
+            <p class="movie-meta">爱情 · 2026 · 1小时48分 · 影视片单推荐</p>
+            <p>小岛邮局里积压了十年的信被重新投递，两段错过的时间在潮汐声中慢慢对齐。画面清透，配乐加分。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">♡ 喜欢 <span class="like-num">141</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="动画" data-title="云端小匠 国产动画电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=70" alt="云层与奇幻天空，对应悟空电影网免费观看的动画片云端小匠" loading="lazy" width="800" height="500">
+            <span class="badge">合家欢</span>
+            <span class="score">8.8</span>
+          </div>
+          <div class="movie-body">
+            <h3>云端小匠</h3>
+            <p class="movie-meta">动画 · 2026 · 1小时36分 · 高清影视在线观看</p>
+            <p>会修理天气的少年跟着爷爷的气象船环游，学会把一场失控的暴雨送回天上。想象力和手工质感都很讨喜。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">♡ 喜欢 <span class="like-num">254</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="悬疑" data-title="第七份证词 悬疑剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70" alt="昏暗走廊与雨夜窗影，悟空电影网免费观看的悬疑剧第七份证词" loading="lazy" width="800" height="500">
+            <span class="badge">悬疑剧集</span>
+            <span class="score">9.0</span>
+          </div>
+          <div class="movie-body">
+            <h3>第七份证词</h3>
+            <p class="movie-meta">悬疑 · 2026 · 12集 · 电影电视剧资源</p>
+            <p>一起旧案在十三年后重新开庭，七位证人的记忆各不相同。剧集用多视角复盘，越往后越耐嚼。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">♡ 喜欢 <span class="like-num">198</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">暂时没有匹配的影片，换个类型标签或关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- CHARTS -->
+  <section id="charts">
+    <div class="container">
+      <div class="section-head">
+        <h2>观影排行：本周热门电影电视剧资源榜</h2>
+        <p>榜单综合近期播放热度、讨论量与收藏量生成，用于呈现悟空电影网免费观看站内的关注趋势，仅作品单参考。</p>
+      </div>
+      <ol class="rank-list">
+        <li>
+          <div>
+            <h3>第七份证词</h3>
+            <p>悬疑剧集 · 12集 · 多视角叙事在结尾收束，讨论度持续走高</p>
+          </div>
+          <span class="rank-up">▲ 上升 3 位</span>
+        </li>
+        <li>
+          <div>
+            <h3>长街晚照</h3>
+            <p>剧情长片 · 细节扎实，关于旧时街巷与家庭记忆的口碑持续发酵</p>
+          </div>
+          <span class="rank-up">▲ 上升 1 位</span>
+        </li>
+        <li>
+          <div>
+            <h3>云端小匠</h3>
+            <p>动画电影 · 适合亲子共看，画面与美术设定获得大量正向评价</p>
+          </div>
+          <span class="rank-up">▲ 上升 5 位</span>
+        </li>
+        <li>
+          <div>
+            <h3>星际回声</h3>
+            <p>科幻新片 · 硬核设定与克制视效并存，二刷比例明显</p>
+          </div>
+          <span class="rank-up">▲ 持平</span>
+        </li>
+        <li>
+          <div>
+            <h3>海雾来信</h3>
+            <p>爱情长片 · 节奏舒缓，海景摄影成为影迷常谈的话题</p>
+          </div>
+          <span class="rank-up">▲ 上升 2 位</span>
+        </li>
+        <li>
+          <div>
+            <h3>疾风边界</h3>
+            <p>动作电影 · 写实动作设计带来稳定的回头观众</p>
+          </div>
+          <span class="rank-up">▲ 新上榜</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt-bg">
+    <div class="container split">
+      <div>
+        <h2>观看指南：怎样高效使用悟空电影网免费观看</h2>
+        <p>很多影迷打开悟空电影网免费观看之后，最常遇到的不是找不到内容，而是不知道先从哪一部看起。建议先按类型标签缩小范围，再用年份和评分做二次判断，最后结合简介里的关键信息决定是否投入两小时。</p>
+        <p>页面中的片单会随档期调整，新片速递与经典回顾通常分开呈现。电影条目侧重时长与单次观影体验，剧集条目则会标注集数与更新节奏，方便你规划每周的追剧安排。</p>
+        <div class="tag-row">
+          <span class="tag">类型筛选</span>
+          <span class="tag">评分参考</span>
+          <span class="tag">片单更新</span>
+          <span class="tag">追剧节奏</span>
+        </div>
+        <p>如果你想更快锁定目标，页面顶部的搜索框支持按片名、类型或年份进行即时过滤；片单卡片的“喜欢”和“收藏”按钮会保留在当前页面会话中，方便你边看边列自己的观影清单。</p>
+      </div>
+      <div class="media-frame">
+        <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=900&q=70" alt="观众手持遥控器选择影片，说明悟空电影网免费观看如何快速筛选电影电视剧资源" loading="lazy" width="900" height="619">
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="review">
+    <div class="container">
+      <div class="section-head">
+        <h2>影迷说：三步读懂一部电影值不值得看</h2>
+        <p>内容可以虚构，判断方法却可以通用。以下三条经验来自长期整理影视片单的编辑视角，帮助你更快做出选择。</p>
+      </div>
+      <div class="tips">
+        <article class="tip">
+          <div class="tip-num" aria-hidden="true">1</div>
+          <h3>先看类型与时长</h3>
+          <p>类型决定了基调，时长决定了耐心。周末夜晚可以放心选择两小时以上的大制作，工作日则更适合一小时半左右的剧情片或短集数剧集，这是使用悟空电影网免费观看时最省力的第一层筛选。</p>
+        </article>
+        <article class="tip">
+          <div class="tip-num" aria-hidden="true">2</div>
+          <h3>再读简介中的冲突</h3>
+          <p>一份好的简介会交代人物目标与阻碍，而不是堆砌形容词。看到“必须在某个期限内做出判断”这类表述，说明影片有明确张力；如果通篇只有氛围词，往往需要谨慎。</p>
+        </article>
+        <article class="tip">
+          <div class="tip-num" aria-hidden="true">3</div>
+          <h3>最后核对评分结构</h3>
+          <p>评分高低只是入口，更值得留意的是分数分布与评价数量。数量充足且分数稳定的电影电视剧资源，通常更符合大众预期；数量少但分数高，则需要用自己的口味去验证。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="alt-bg">
+    <div class="container about">
+      <div>
+        <h2>关于悟空电影网免费观看</h2>
+        <p>悟空电影网免费观看是一个面向中文影迷的影视内容聚合与片单整理站点。我们把分散的观影信息按题材、年份、口碑重新组织，让大家在打开页面后，第一时间看到清晰的电影电视剧资源结构与可读的简介文本。</p>
+        <p>站内条目以编辑推荐和大众热度两条线并行，既关注新片速递，也保留经典回顾。每一条介绍都尽量给出可验证的创作信息，避免空泛评价，让“免费电影观看”这件事变得更透明、更少试错成本。</p>
+        <p>页面内容与交互均围绕影迷的真实使用路径设计：搜索、筛选、收藏与排行，都是为了减少从“想看”到“开始看”之间的摩擦。</p>
+      </div>
+      <div class="media-frame">
+        <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=900&q=70" alt="电影胶片与放映设备特写，象征悟空电影网免费观看对影视片单的整理与推荐" loading="lazy" width="900" height="619">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于影视片单、筛选方式与追剧节奏的几个高频疑问，集中回答如下。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">悟空电影网免费观看的片单多久更新一次？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>精选片单与排行通常按周调整，新片速递会在档期前后补充条目，经典回顾则按主题不定期增补。建议在页面上方搜索框输入关键词，直接查看当前收录情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何按类型快速找到想看的影片？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>在精选片单区域点击科幻、剧情、动作、爱情、动画或悬疑标签，卡片列表会即时过滤。也可以直接在顶部搜索框输入片名或年份，两处筛选条件会共同生效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和喜欢记录会保留多久？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>收藏与喜欢的状态保存在当前浏览器会话中，方便你浏览时连续整理观影清单。刷新或关闭页面后记录会重置，建议把满意的条目另行记下。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">评分和排行依据是什么？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>评分用于呈现作品整体口碑区间，排行则综合讨论热度、收藏量与近期关注度生成，均为编辑整理后的参考信息，并不构成对作品质量的绝对判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧集和电影在页面上如何区分？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>片单卡片的元信息行会标注类型与形态，电影显示时长，剧集显示集数。剧集条目还会在简介中说明更新节奏，便于安排每周的追剧时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>悟空电影网免费观看</h3>
+        <p style="color:#a9b8d8;font-size:.9rem">为影迷整理高清电影、热播剧集与动漫综艺的片单与推荐，用更短路径找到今晚想看的作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#featured">精选片单</a></li>
+          <li><a href="#charts">观影排行</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#featured">科幻电影推荐</a></li>
+          <li><a href="#featured">悬疑剧集解析</a></li>
+          <li><a href="#featured">爱情长片片单</a></li>
+          <li><a href="#featured">合家欢动画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li><a href="#review">评分参考说明</a></li>
+          <li><a href="#guide">筛选使用技巧</a></li>
+          <li><a href="#faq">追剧节奏建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 悟空电影网免费观看 · 影视内容编辑与片单整理</span>
+      <span>页面内容为影视资讯整理，仅供观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"悟空电影网免费观看",
+  "url":"https://www.wukongmovie.example/",
+  "description":"悟空电影网免费观看提供高清电影、电视剧、动漫与综艺的片单推荐与观影指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wukongmovie.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"悟空电影网免费观看",
+    "description":"面向中文影迷的影视片单与资讯整理站点"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 类型筛选 + 搜索过滤 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#movieGrid .movie-card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var genre=card.getAttribute('data-genre');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchGenre=activeFilter==='all'||genre===activeFilter;
+      var matchKw=kw===''||title.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var show=matchGenre&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();showToast('已按关键词筛选影片');}
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.like-num');
+      var n=parseInt(numEl.textContent,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent=n-1;
+        btn.innerHTML='♡ 喜欢 <span class="like-num">'+(n-1)+'</span>';
+      }else{
+        btn.classList.add('on');
+        btn.innerHTML='♥ 已喜欢 <span class="like-num">'+(n+1)+'</span>';
+        showToast('已标记为喜欢');
+      }
+      /* 事件委托已绑定在按钮上，重新绑定不必要 */
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'收藏';
+      showToast(on?'已加入观影清单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight='0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight=a.scrollHeight+'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 初始筛选状态 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
