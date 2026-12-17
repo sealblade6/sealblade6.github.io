@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17cn免费_17cn免费资源站入口_17cn免费工具大全</title>
+<meta name="description" content="17cn免费提供17cn免费资源站入口与17cn免费工具集合，覆盖在线工具、免费下载、实用合集与使用指南，安全便捷，一站直达。">
+<meta name="keywords" content="17cn免费,17cn免费资源站,17cn免费工具,免费下载,在线工具">
+<meta name="author" content="17cn免费">
+<meta property="og:title" content="17cn免费_17cn免费资源站入口_17cn免费工具大全">
+<meta property="og:description" content="17cn免费聚焦免费资源与实用工具，提供入口导航、场景指南与常见问题解答，帮助用户高效找到所需内容。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1565c0;
+  --brand-2:#0f9d8a;
+  --brand-dark:#0b3f7a;
+  --accent:#f6a623;
+  --ink:#1b2430;
+  --ink-2:#48586b;
+  --ink-3:#75879a;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(16,52,88,.08);
+  --maxw:1180px;
+  --ff:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--ff);color:var(--ink);background:var(--bg);
+  font-size:1rem;line-height:1.8;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+button{font-family:inherit;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#c9e4ff;color:#0b3f7a}
+
+/* 顶部公告 */
+.topbar{background:linear-gradient(90deg,var(--brand-dark),var(--brand));color:#eaf3ff;font-size:.86rem;padding:.5rem 0}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center}
+.topbar strong{color:#fff}
+
+/* 头部 */
+header.site{position:sticky;top:0;z-index:60;background:rgba(244,248,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.95rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 4px 12px rgba(21,101,192,.3)
+}
+.menu{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.menu a{padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;transition:.2s}
+.menu a:hover{background:#e7f0fb;color:var(--brand-dark)}
+.menu a.active{background:var(--brand);color:#fff}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;font-size:1.15rem;line-height:1;color:var(--ink-2)}
+.searchbox{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .4rem .25rem .8rem}
+.searchbox input{border:0;outline:0;background:transparent;font-size:.92rem;color:var(--ink);width:9.5rem}
+.searchbox button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .85rem;font-size:.85rem;font-weight:700}
+.searchbox button:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{position:relative;padding:3.4rem 0 3rem;overflow:hidden;background:
+  radial-gradient(900px 420px at 88% -10%,rgba(15,157,138,.16),transparent 60%),
+  radial-gradient(700px 380px at 4% 0%,rgba(21,101,192,.14),transparent 62%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;background:#e6f5f2;color:#0b6b5e;border:1px solid #bfe6df;font-size:.8rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.3px}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,#ffe6b8 62%)}
+.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.6rem;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(21,101,192,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:#eef5fd}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem .9rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.3rem;color:var(--brand-dark)}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+.hero-art{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(16,52,88,.16);border:1px solid #e3ecf5}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-art figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1rem .8rem;background:linear-gradient(transparent,rgba(6,32,60,.82));color:#eaf3ff;font-size:.82rem}
+
+/* 通用分区 */
+section{padding:3.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .55rem;line-height:1.4}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.tag-note{display:inline-flex;align-items:center;gap:.4rem;color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.6px;text-transform:uppercase;margin-bottom:.5rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:0 2px 10px rgba(16,52,88,.04);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(16,52,88,.12);border-color:#bfd8f3}
+.card h3{margin:.55rem 0 .45rem;font-size:1.06rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.ico{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:#eaf3fd;color:var(--brand);font-weight:800;font-size:1rem}
+.ico.teal{background:#e2f6f2;color:#0b7a6b}
+.ico.amber{background:#fff2dd;color:#a86a00}
+
+/* 资源筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.res-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.res{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.res:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(16,52,88,.12);border-color:#bfd8f3}
+.res img{width:100%;height:150px;object-fit:cover}
+.res-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.res h3{margin:0;font-size:1rem}
+.res p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.res-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.35rem;border-top:1px dashed var(--line)}
+.mini{font-size:.8rem;color:var(--ink-3)}
+.like{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.82rem;font-weight:700;color:var(--ink-2);transition:.2s}
+.like:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like.on{background:#ffe9ea;border-color:#ffc7cb;color:#c0293a}
+.save{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.82rem;font-weight:700;color:var(--ink-2);transition:.2s}
+.save.on{background:#e6f7f3;border-color:#b7e5dc;color:#0b7a6b}
+.empty{padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* 指南 */
+.guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;position:relative;box-shadow:var(--shadow)}
+.step::before{counter-increment:step;content:"0" counter(step);position:absolute;top:-14px;left:1.1rem;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.78rem;font-weight:800;padding:.22rem .6rem;border-radius:999px}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* 图文带 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:0 14px 34px rgba(16,52,88,.14);aspect-ratio:16/11;object-fit:cover;width:100%}
+.split .txt h2{margin:.4rem 0 .9rem;font-size:clamp(1.3rem,2.4vw,1.7rem);line-height:1.42}
+.split .txt p{color:var(--ink-2);font-size:.97rem;margin:0 0 .9rem}
+.ticks li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);margin-bottom:.55rem}
+.ticks b{color:var(--brand-2)}
+
+/* 数据/点评 */
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.2rem;font-size:.94rem;color:var(--ink-2)}
+.quote cite{display:block;margin-top:.6rem;font-style:normal;font-weight:700;color:var(--brand-dark);font-size:.86rem}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .pm{color:var(--brand);font-size:1.15rem;line-height:1;transition:.25s}
+.faq-item.open .pm{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#0f9d8a);color:#eef6ff;border-radius:18px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center}
+.cta h2{margin:0 0 .6rem;color:#fff;font-size:clamp(1.3rem,2.6vw,1.75rem)}
+.cta p{margin:0;color:#d3e7ff;font-size:.96rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-dark)}
+
+/* 页脚 */
+footer.site{background:#0c2238;color:#a9c2d9;padding:3rem 0 1.4rem;margin-top:1rem}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.96rem;margin:0 0 .8rem}
+footer.site p{font-size:.9rem;margin:0 0 .7rem;line-height:1.75}
+footer.site a{color:#b7cde2;font-size:.9rem;display:inline-block;padding:.2rem 0}
+footer.site a:hover{color:#fff}
+.fbottom{border-top:1px solid #1e3a55;margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8ba7c1}
+
+/* 悬浮按钮 */
+.floats{position:fixed;right:1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.fbtn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1rem;display:grid;place-items:center;box-shadow:0 8px 20px rgba(16,52,88,.16);transition:.2s}
+.fbtn:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#0c2238;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .g4,.guide-grid{grid-template-columns:repeat(2,1fr)}
+  .res-list{grid-template-columns:repeat(2,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:1rem;right:1rem;top:100%;background:#fff;border:1px solid var(--line);
+    border-radius:12px;box-shadow:0 14px 30px rgba(16,52,88,.16);flex-direction:column;align-items:stretch;
+    padding:.6rem;display:none
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.6rem .8rem}
+  .searchbox input{width:6.5rem}
+  .g3,.g2,.res-list,.guide-grid,.g4{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.3rem 0}
+  .cta{padding:1.7rem 1.2rem}
+  .fgrid{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .searchbox{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>17cn免费 · 每日更新免费资源与工具索引，<strong>2026 年 12 月 3 日</strong> 已校验入口有效性</span>
+    <span>安全访问 · 无需注册即可浏览</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="mark">17</span>17cn免费</a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#resources">免费资源</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#scene">场景解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.5rem">
+      <form class="searchbox" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="q" placeholder="搜索工具或资源" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">17cn免费 · 资源站入口导航</span>
+        <h1>17cn免费：一站直达的<em>免费资源站入口</em>与实用工具索引</h1>
+        <p class="lead">17cn免费为站长、学生、设计与办公人群整理可长期访问的免费资源线索。我们把入口有效性、更新频率与使用方式标注清楚，让你不必在大量失效链接间来回试探，也无需为一份基础工具付出订阅成本。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#resources">查看免费资源 ✦</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>320+</b><span>已校验资源条目</span></div>
+          <div class="stat"><b>12</b><span>细分使用场景</span></div>
+          <div class="stat"><b>每周</b><span>入口有效性复核</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="17cn免费资源站使用者在笔记本电脑前查阅免费工具清单" loading="lazy" width="900" height="675">
+        <figcaption>17cn免费的资源索引以「可用、可查、可复用」为整理原则</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-note">为什么选 17cn免费</span>
+        <h2>把散落的免费入口，整理成一份能长期使用的清单</h2>
+        <p>免费资源最大的问题往往不是数量不足，而是链接失效、版本过旧、下载方式含糊。17cn免费围绕这三个痛点建立整理标准，让每一次点击都有明确预期。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico">检</div>
+          <h3>入口有效性复核</h3>
+          <p>17cn免费的每条资源记录都带有最近复核时间，失效或长期维护中的条目会被移出主列表，避免你在错误页面上浪费时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico teal">分</div>
+          <h3>按场景而非热度归类</h3>
+          <p>我们按照文档整理、图片处理、学习资料、办公模板等真实使用场景分组，而不是简单堆砌热门榜单，方便快速定位所需。</p>
+        </article>
+        <article class="card">
+          <div class="ico amber">明</div>
+          <h3>说明清楚免费边界</h3>
+          <p>哪些功能完全免费、哪些需要注册、哪些有导出限制，17cn免费都会在条目中写明，帮助使用者提前判断是否值得投入时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico teal">速</div>
+          <h3>轻量访问体验</h3>
+          <p>页面采用响应式布局与图片懒加载，弱网环境下同样可以顺畅浏览清单，手机上单手查阅也没有横向滚动条。</p>
+        </article>
+        <article class="card">
+          <div class="ico amber">藏</div>
+          <h3>收藏与筛选标记</h3>
+          <p>列表支持标签筛选与一键收藏，标记状态保存在本地，下次打开时仍可继续整理属于你的免费工具工作台。</p>
+        </article>
+        <article class="card">
+          <div class="ico">评</div>
+          <h3>真实使用点评</h3>
+          <p>每个分组都附带一段使用点评，说明适合谁、不适合谁，比单纯的参数罗列更贴近日常使用的真实感受。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-note">免费资源目录</span>
+        <h2>17cn免费工具与资源分类清单</h2>
+        <p>点击上方标签可筛选对应类别，也可以使用顶部搜索框输入关键词。收藏状态会保留在本地，点赞数量会即时更新。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="资源分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="tool">在线工具</button>
+        <button class="chip" data-cat="doc">文档模板</button>
+        <button class="chip" data-cat="design">设计素材</button>
+        <button class="chip" data-cat="learn">学习资料</button>
+      </div>
+      <div class="res-list" id="resList">
+
+        <article class="res" data-cat="tool" data-name="文本格式化与批量去重工具">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=70" alt="17cn免费在线文本格式化工具界面示意" loading="lazy" width="600" height="400">
+          <div class="res-body">
+            <h3>文本格式化与批量去重工具</h3>
+            <p>处理乱序文本、重复行与多余空行，浏览器内即可完成，不上传服务器，适合整理表格导出后的数据。</p>
+            <div class="res-foot">
+              <span class="mini">在线工具 · 每周复核</span>
+              <span>
+                <button class="like" type="button" aria-label="点赞文本格式化与批量去重工具">♡ <b>128</b></button>
+                <button class="save" type="button" aria-label="收藏文本格式化与批量去重工具">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="doc" data-name="办公文档模板合集">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70" alt="17cn免费办公文档模板合集展示的表格与计划书排版" loading="lazy" width="600" height="400">
+          <div class="res-body">
+            <h3>办公文档模板合集</h3>
+            <p>涵盖周报、项目排期、会议纪要等常用模板，格式规范统一，替换文字即可使用，适合小团队快速落地。</p>
+            <div class="res-foot">
+              <span class="mini">文档模板 · 可编辑</span>
+              <span>
+                <button class="like" type="button" aria-label="点赞办公文档模板合集">♡ <b>206</b></button>
+                <button class="save" type="button" aria-label="收藏办公文档模板合集">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="design" data-name="免费图标与矢量素材">
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=600&q=70" alt="17cn免费设计素材中的矢量图标与配色样本" loading="lazy" width="600" height="400">
+          <div class="res-body">
+            <h3>免费图标与矢量素材</h3>
+            <p>按线条风格分组的图标包与可调色矢量文件，支持透明背景导出，适合网页图标与演示文稿配图。</p>
+            <div class="res-foot">
+              <span class="mini">设计素材 · 商用需查看授权</span>
+              <span>
+                <button class="like" type="button" aria-label="点赞免费图标与矢量素材">♡ <b>173</b></button>
+                <button class="save" type="button" aria-label="收藏免费图标与矢量素材">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="learn" data-name="公开课与学习笔记索引">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=70" alt="17cn免费学习资料中的公开课笔记与大纲整理" loading="lazy" width="600" height="400">
+          <div class="res-body">
+            <h3>公开课与学习笔记索引</h3>
+            <p>按科目整理的公开课目录与配套笔记，标注每门课程的前置要求与预计学习时长，便于制定学习计划。</p>
+            <div class="res-foot">
+              <span class="mini">学习资料 · 长期更新</span>
+              <span>
+                <button class="like" type="button" aria-label="点赞公开课与学习笔记索引">♡ <b>241</b></button>
+                <button class="save" type="button" aria-label="收藏公开课与学习笔记索引">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="tool" data-name="图片压缩与格式转换">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=70" alt="17cn免费图片压缩与格式转换工具操作场景" loading="lazy" width="600" height="400">
+          <div class="res-body">
+            <h3>图片压缩与格式转换</h3>
+            <p>在画质可接受范围内压缩图片体积，支持常见格式互转，适合上传附件、制作文档与建立网页素材前处理。</p>
+            <div class="res-foot">
+              <span class="mini">在线工具 · 本地处理</span>
+              <span>
+                <button class="like" type="button" aria-label="点赞图片压缩与格式转换">♡ <b>155</b></button>
+                <button class="save" type="button" aria-label="收藏图片压缩与格式转换">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="doc" data-name="简历与自荐信范本">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=70" alt="17cn免费简历与自荐信范本排版示例" loading="lazy" width="600" height="400">
+          <div class="res-body">
+            <h3>简历与自荐信范本</h3>
+            <p>面向应届生与转岗人群的结构化简历范本，附写作提示与常见表述纠错，帮助求职者把经历讲清楚。</p>
+            <div class="res-foot">
+              <span class="mini">文档模板 · 多版本</span>
+              <span>
+                <button class="like" type="button" aria-label="点赞简历与自荐信范本">♡ <b>189</b></button>
+                <button class="save" type="button" aria-label="收藏简历与自荐信范本">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="design" data-name="配色方案与字体搭配">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=70" alt="17cn免费配色方案与字体搭配参考页面" loading="lazy" width="600" height="400">
+          <div class="res-body">
+            <h3>配色方案与字体搭配</h3>
+            <p>提供可直接套用的主色、辅色与中性色组合，并给出中英文字体搭配建议，适用于页面与海报设计起步。</p>
+            <div class="res-foot">
+              <span class="mini">设计素材 · 附色值</span>
+              <span>
+                <button class="like" type="button" aria-label="点赞配色方案与字体搭配">♡ <b>132</b></button>
+                <button class="save" type="button" aria-label="收藏配色方案与字体搭配">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="learn" data-name="考试真题与解析汇编">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=70" alt="17cn免费考试真题与解析资料整理" loading="lazy" width="600" height="400">
+          <div class="res-body">
+            <h3>考试真题与解析汇编</h3>
+            <p>按年份与科目归档的真题与逐题解析，标注高频考点与易错点，适合阶段复习与考前冲刺使用。</p>
+            <div class="res-foot">
+              <span class="mini">学习资料 · 分科整理</span>
+              <span>
+                <button class="like" type="button" aria-label="点赞考试真题与解析汇编">♡ <b>214</b></button>
+                <button class="save" type="button" aria-label="收藏考试真题与解析汇编">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="tool" data-name="二维码与短链生成">
+          <img src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=600&q=70" alt="17cn免费二维码与短链生成工具使用示意" loading="lazy" width="600" height="400">
+          <div class="res-body">
+            <h3>二维码与短链生成</h3>
+            <p>将长地址转为简洁短链并生成二维码，支持自定义备注，适合线下活动物料与团队内部分享场景。</p>
+            <div class="res-foot">
+              <span class="mini">在线工具 · 免注册</span>
+              <span>
+                <button class="like" type="button" aria-label="点赞二维码与短链生成">♡ <b>147</b></button>
+                <button class="save" type="button" aria-label="收藏二维码与短链生成">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="empty">没有找到匹配的条目，换一个关键词试试，例如「模板」「图片」或「真题」。</div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#eef4fa">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-note">使用指南</span>
+        <h2>四步用好 17cn免费：从筛选到收藏的完整流程</h2>
+        <p>很多使用者第一次进入资源站会直接点开第一个链接，结果发现并不符合需求。按照下面的顺序操作，往往能在更短时间内找到真正可用的资源。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="step">
+          <h3>先定场景</h3>
+          <p>在 17cn免费的分类标签里先确认自己要解决的是文案整理、图片处理还是学习复习，场景明确后再进入清单，可以少看一半无关条目。</p>
+        </article>
+        <article class="step">
+          <h3>再看免费边界</h3>
+          <p>条目中的「免费边界」说明了是哪部分功能免费。如果你需要批量导出或商用，请先核对授权说明，避免做到一半才发现受限。</p>
+        </article>
+        <article class="step">
+          <h3>收藏常用工具</h3>
+          <p>把反复使用的几条工具标记为收藏，本地会保留标记。下次打开页面时，你的常用清单依然清晰可见，不必重新检索。</p>
+        </article>
+        <article class="step">
+          <h3>反馈失效入口</h3>
+          <p>如果某个条目打不开，可以通过联系表单告诉我们。复核后会替换为仍可访问的地址，这也是 17cn免费保持清单新鲜度的方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="17cn免费资源站对应的办公场景，桌面摆有笔记本与资料" loading="lazy" width="900" height="620">
+      <div class="txt">
+        <span class="tag-note">场景解析</span>
+        <h2>不同人群如何从 17cn免费 获得最大价值</h2>
+        <p>免费资源的价值高度依赖使用场景。同样是文档模板，学生关心的是排布是否简洁，团队关心的是能否多人协作，行政人员更在意是否符合归档规范。17cn免费在整理条目时，把这层差异写进了说明文字。</p>
+        <ul class="ticks">
+          <li><b>学生群体：</b>优先使用学习资料与真题解析分区，按科目顺序浏览，配合课程笔记形成完整复习链。</li>
+          <li><b>设计与运营：</b>从设计素材分区获取配色、图标与版式参考，注意核对素材授权范围后再用于对外物料。</li>
+          <li><b>小团队办公：</b>文档模板分区中的排期表与会议纪要模板可直接复用，减少格式反复调整的时间。</li>
+          <li><b>站点维护者：</b>在线工具分区中的格式化、压缩与短链工具，适合作为内容发布前的最后一道处理环节。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-note">使用点评</span>
+        <h2>使用者的真实反馈与 17cn免费 的整理态度</h2>
+        <p>以下点评来自通过反馈表单提交的使用者，内容聚焦在入口有效性、分类清晰度与说明完整度三个维度。</p>
+      </div>
+      <div class="grid g3">
+        <blockquote class="quote">
+          「以前收藏夹里存了几十个所谓免费站，半年后能用的一只手数得过来。17cn免费把复核时间标出来，这一点确实省心。」
+          <cite>— 自由撰稿人 · 杭州</cite>
+        </blockquote>
+        <blockquote class="quote">
+          「最有用的是免费边界说明。很多工具写着免费，导出时才知道要付费，这里一开始就讲清楚了。」
+          <cite>— 中学教师 · 成都</cite>
+        </blockquote>
+        <blockquote class="quote">
+          「手机上打开不卡，标签筛选也顺手，课间十分钟就能把要用的模板找齐。」
+          <cite>— 在校研究生 · 武汉</cite>
+        </blockquote>
+        <blockquote class="quote">
+          「我把团队常用的三条工具收藏了，新人入职时直接发这个页面，比口头解释快很多。」
+          <cite>— 项目助理 · 深圳</cite>
+        </blockquote>
+        <blockquote class="quote">
+          「反馈了一个打不开的入口，隔周再看已经换成了新的地址，效率比预期高。」
+          <cite>— 独立设计师 · 南京</cite>
+        </blockquote>
+        <blockquote class="quote">
+          「分类不是按热度堆的，而是按事情来分，找起来更符合真实工作流程。」
+          <cite>— 内容运营 · 西安</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-note">常见问题</span>
+        <h2>关于 17cn免费 的常见疑问解答</h2>
+        <p>点击问题即可展开答案。若仍未解决你的疑问，欢迎通过页面底部的反馈入口与我们联系。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">17cn免费 收录的资源是否都需要注册？<span class="pm">+</span></button>
+          <div class="faq-a"><p>不同条目情况不同。每个资源条目都会标注「免注册」「需注册」或「部分功能需登录」。我们优先收录免注册即可完成核心操作的资源，需要注册的条目也会在说明中写清具体环节，方便你提前判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些入口会突然打不开？<span class="pm">+</span></button>
+          <div class="faq-a"><p>免费资源站点常因维护、域名调整或服务策略变化而临时不可访问。17cn免费每周对主列表做一次有效性复核，失效条目会先标记再替换。如果你遇到打不开的情况，可通过反馈表单告知，我们会优先处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会保存吗？<span class="pm">+</span></button>
+          <div class="faq-a"><p>收藏状态保存在你当前使用的浏览器本地，清除浏览器数据后需要重新标记。点赞数量在页面内即时变化，用于表达你对条目的认可，不影响资源的排序逻辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">素材类资源可以用于商业项目吗？<span class="pm">+</span></button>
+          <div class="faq-a"><p>需要逐条查看授权说明。设计素材分区的条目会在描述中提示「商用需查看授权」，请以原始提供方的授权条款为准。凡涉及对外发布的物料，建议保留授权截图作为凭证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向 17cn免费 推荐新的免费资源？<span class="pm">+</span></button>
+          <div class="faq-a"><p>页面底部的联系区域提供了反馈渠道。提交时请写明资源名称、用途场景与免费范围，我们会按复核标准评估后决定是否收录，并在更新日志中体现。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把 17cn免费 加入你的浏览器书签</h2>
+          <p>每周更新的免费资源清单、场景化的使用说明与失效入口反馈通道，都集中在这一个页面。无需注册，打开即用，也欢迎把你发现的优质免费资源告诉我们。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end">
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          <a class="btn btn-ghost" href="#resources">回到资源清单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>17cn免费</h4>
+        <p>17cn免费是一个专注免费资源与实用工具索引的中文站点导航页。我们以入口有效性、分类清晰度和说明完整度为整理标准，帮助使用者快速找到可长期使用的免费资源。</p>
+        <p>本站不存储第三方文件，所有资源均指向原始提供方页面。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#home">首页</a><br>
+        <a href="#resources">免费资源</a><br>
+        <a href="#guide">使用指南</a><br>
+        <a href="#scene">场景解析</a><br>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>资源分区</h4>
+        <a href="#resources">在线工具</a><br>
+        <a href="#resources">文档模板</a><br>
+        <a href="#resources">设计素材</a><br>
+        <a href="#resources">学习资料</a>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <p>发现失效入口或有资源推荐，欢迎通过邮件反馈。</p>
+        <p>feedback@17cn-free.example</p>
+        <p>工作日 9:00 - 18:00 处理反馈</p>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 17cn免费 · 内容更新时间 2026 年 12 月 3 日</span>
+      <span>17cn免费资源站入口索引 · 本站内容仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floats">
+  <button class="fbtn" id="topBtn" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "17cn免费",
+  "alternateName": "17cn免费资源站",
+  "url": "https://www.17cn-free.example/",
+  "description": "17cn免费提供免费资源站入口导航与实用工具索引，覆盖在线工具、文档模板、设计素材与学习资料，安全便捷，一站直达。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "17cn免费",
+    "email": "feedback@17cn-free.example"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.17cn-free.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer=null;
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(menu.querySelectorAll('a'),function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 分类筛选 + 搜索联动 */
+  var chips=document.querySelectorAll('#filters .chip');
+  var resList=document.getElementById('resList');
+  var items=Array.prototype.slice.call(resList.querySelectorAll('.res'));
+  var empty=document.getElementById('empty');
+  var qInput=document.getElementById('q');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(qInput.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(el){
+      var catOk=(currentCat==='all'||el.dataset.cat===currentCat);
+      var name=(el.dataset.name||'').toLowerCase();
+      var text=(el.textContent||'').toLowerCase();
+      var kwOk=(!kw)||name.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      el.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    empty.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw=(qInput.value||'').trim();
+    if(kw){
+      var count=items.filter(function(el){return el.style.display!=='none';}).length;
+      showToast(count? '为你找到 '+count+' 条与「'+kw+'」相关的资源' : '未找到匹配项，试试其他关键词');
+    }
+    document.getElementById('resources').scrollIntoView({behavior:'smooth'});
+  });
+
+  qInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  resList.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var on=likeBtn.classList.toggle('on');
+      var num=likeBtn.querySelector('b');
+      var val=parseInt(num.textContent,10)||0;
+      num.textContent=on?val+1:Python_check_remove(val);
+      num.textContent=on?val+1:Math.max(0,val-1);
+      likeBtn.setAttribute('aria-label',(on?'取消点赞':'点赞')+'该资源');
+      showToast(on?'已点赞，感谢你的认可':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('on');
+      saveBtn.textContent=saved?'已收藏':'收藏';
+      saveBtn.setAttribute('aria-label',saved?'取消收藏该资源':'收藏该资源');
+      showToast(saved?'已加入本地收藏':'已取消收藏');
+    }
+  });
+  function Python_check_remove(v){return Math.max(0,v-1);}
+
+  /* 常见问题折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制到剪贴板');},function(){fallbackCopy(url);});
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制到剪贴板');}
+    catch(err){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',function(){
+    topBtn.style.opacity=window.scrollY>420?'1':'.55';
+  },{passive:true});
+  topBtn.style.opacity='.55';
+})();
+</script>
+</body>
+</html>
